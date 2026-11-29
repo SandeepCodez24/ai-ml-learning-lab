@@ -1,0 +1,1 @@
+Implement arrays/lists, stacks, queues, linked structures, hash tables, trees, heaps and graphs. Record operations, invariants, time complexity and tests.

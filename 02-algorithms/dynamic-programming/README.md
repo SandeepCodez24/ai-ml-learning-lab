@@ -1,0 +1,1 @@
+Learn overlapping subproblems and optimal substructure. Work through memoisation, tabulation, knapsack, sequence and path problems. Explain the state and recurrence before coding.

@@ -1,0 +1,1 @@
+Index your handwritten Python notes and programming diagrams here. Use dated filenames and a short topic index.

@@ -1,0 +1,1 @@
+Analyse time and space complexity with Big-O, Big-Theta and Big-Omega. Compare theoretical growth with measured runtime and state assumptions.

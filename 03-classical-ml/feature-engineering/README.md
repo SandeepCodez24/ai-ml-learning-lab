@@ -1,0 +1,1 @@
+Practise missing values, categorical encoding, scaling, transformations, feature selection and leakage prevention. Keep preprocessing inside fitted pipelines.

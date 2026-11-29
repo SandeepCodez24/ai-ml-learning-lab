@@ -1,0 +1,1 @@
+Store small Python projects here: number guessing game, word game, expense analyser, CSV explorer, command-line quiz and text-based chatbot. Each project should have clear run instructions and tests.

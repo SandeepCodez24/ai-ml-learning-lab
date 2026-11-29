@@ -1,0 +1,1 @@
+Explore clustering, dimensionality reduction, density estimation and anomaly detection. Try k-means, hierarchical clustering, PCA and DBSCAN; interpret results.

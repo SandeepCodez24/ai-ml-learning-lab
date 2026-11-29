@@ -1,0 +1,1 @@
+Store focused Jupyter notebooks for Python exploration. Restart and run all cells before committing. Remove local paths, secrets and large embedded outputs. Move reusable code into .py modules when appropriate.

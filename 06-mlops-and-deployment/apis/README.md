@@ -1,0 +1,1 @@
+Wrap a trained model in a clear inference interface, validate inputs, return structured outputs and handle errors. Start with a small FastAPI service.

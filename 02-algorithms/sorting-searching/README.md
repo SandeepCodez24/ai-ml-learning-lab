@@ -1,0 +1,1 @@
+Implement linear and binary search; insertion, merge, quick and heap sort. Compare correctness and runtime across input sizes.

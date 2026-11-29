@@ -1,0 +1,1 @@
+Understand queries, keys, values, scaled dot-product attention, multi-head attention, positional information, residuals, normalisation and encoder/decoder blocks. Build a small transformer block.

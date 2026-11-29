@@ -1,0 +1,1 @@
+Store independent hypotheses, controlled experiments, ablations and analysis. Change one important factor at a time where possible; retain configurations and negative results.

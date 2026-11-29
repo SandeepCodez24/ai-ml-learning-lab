@@ -1,0 +1,1 @@
+Study logistic regression, kNN, perceptrons, naive Bayes and margin-based classifiers. Evaluate with confusion matrices, precision, recall, F1, ROC/PR curves and calibration.

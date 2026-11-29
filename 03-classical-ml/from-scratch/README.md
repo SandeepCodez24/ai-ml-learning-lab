@@ -1,0 +1,1 @@
+Store educational NumPy implementations of linear regression, logistic regression, kNN, decision trees, k-means, PCA and gradient descent. Add tests and compare with a trusted library.

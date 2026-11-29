@@ -1,0 +1,1 @@
+Store one Markdown review per paper using templates/paper-review.md. Capture citation, problem, contribution, method, assumptions, datasets, metrics, limitations and follow-up questions.

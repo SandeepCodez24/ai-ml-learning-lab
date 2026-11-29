@@ -1,0 +1,1 @@
+Create one short Markdown file per concept. Include a plain-language explanation, key equation, tiny example, common misconception, three recall questions and links to implementation evidence.

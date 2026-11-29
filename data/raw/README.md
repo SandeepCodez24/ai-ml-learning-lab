@@ -1,0 +1,1 @@
+Raw datasets are ignored by Git. Put dataset acquisition instructions and provenance in the project README. Only add a tiny sample if its licence permits it and it is genuinely necessary.

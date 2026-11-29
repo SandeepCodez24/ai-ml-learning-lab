@@ -1,0 +1,1 @@
+Study one-hot representations, Word2Vec, learned embeddings, sentence embeddings and semantic similarity. Build nearest-neighbour retrieval and inspect failure cases.

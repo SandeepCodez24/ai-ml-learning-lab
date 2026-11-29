@@ -1,0 +1,1 @@
+Track configuration, dataset version, code revision, random seed, metrics and artefacts. Compare experiments fairly and preserve informative failed runs.

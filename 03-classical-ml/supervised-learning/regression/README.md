@@ -1,0 +1,1 @@
+Start with a mean baseline and linear regression; then polynomial features, Ridge/Lasso and tree regression. Implement least squares and gradient descent; evaluate with MAE, MSE/RMSE and residual analysis.

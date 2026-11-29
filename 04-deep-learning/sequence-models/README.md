@@ -1,0 +1,1 @@
+Study sequence representations, RNNs, LSTMs/GRUs, teacher forcing, sequence-to-sequence models and attention. Implement a small sequence task before transformers.

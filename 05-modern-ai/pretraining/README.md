@@ -1,0 +1,1 @@
+Study dataset construction, filtering, tokenisation, next-token prediction, optimisation, scaling and compute trade-offs. Begin with a tiny corpus and small model.

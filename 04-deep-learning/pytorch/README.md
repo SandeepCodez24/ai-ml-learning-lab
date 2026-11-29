@@ -1,0 +1,1 @@
+Learn tensors, autograd, nn.Module, datasets/DataLoaders, loss functions, optimisers, training loops, device handling, checkpointing and reproducibility. Prefer official PyTorch tutorials.

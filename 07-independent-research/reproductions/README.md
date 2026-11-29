@@ -1,0 +1,1 @@
+Reproduce a manageable paper result. Record paper version, code commit, data version, environment, seeds, hardware, deviations and measured results. Explain gaps from published results.

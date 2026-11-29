@@ -1,0 +1,1 @@
+Study autoencoders, VAEs, GANs, diffusion and multimodal models. Reproduce small examples and evaluate quality, diversity and failure modes.

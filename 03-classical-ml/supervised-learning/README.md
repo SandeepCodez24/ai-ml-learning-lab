@@ -1,0 +1,1 @@
+Learn from labelled examples. Cover regression and classification, loss functions, feature representations, regularisation, train/validation/test splits and generalisation.

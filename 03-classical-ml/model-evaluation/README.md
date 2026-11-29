@@ -1,0 +1,1 @@
+Study validation strategies, cross-validation, baselines, metric choice, threshold tuning, error analysis, calibration, class imbalance and uncertainty. Keep the test set untouched until final evaluation.

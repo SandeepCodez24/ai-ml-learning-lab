@@ -1,0 +1,1 @@
+Learn dataset manifests, immutable source references, preprocessing versions and checksums. Avoid storing large raw data in Git.

@@ -1,0 +1,1 @@
+Deploy a small model API or demo. Document environment variables, resource needs, build steps, rollback and limitations. Never commit credentials.

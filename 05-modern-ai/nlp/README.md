@@ -1,0 +1,1 @@
+Study text preprocessing, language modelling, word representations, sequence tasks, parsing, classification, generation and evaluation. Start with CS224N.

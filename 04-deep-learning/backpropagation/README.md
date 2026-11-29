@@ -1,0 +1,1 @@
+Derive and implement gradients for a tiny computational graph and multilayer perceptron. Check analytical gradients using finite differences; understand the chain rule and automatic differentiation.

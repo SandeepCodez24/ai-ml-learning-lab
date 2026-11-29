@@ -1,0 +1,1 @@
+Study image tensors, convolution, pooling, CNN architectures, augmentation, transfer learning, classification, detection and segmentation. Record dataset licences and per-class metrics.

@@ -1,0 +1,1 @@
+Study tool calling, structured outputs, state, planning, orchestration, memory, error handling, human approval and security. Start with a constrained agent and measurable criteria.

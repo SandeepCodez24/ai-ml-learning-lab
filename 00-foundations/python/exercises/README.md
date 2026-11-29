@@ -1,0 +1,1 @@
+Store your own Python practice solutions here. Use one file per problem or a clearly named folder for multi-file exercises. Record the problem source as a link, your approach, tests and lessons. Do not commit official solutions unless redistribution is permitted.

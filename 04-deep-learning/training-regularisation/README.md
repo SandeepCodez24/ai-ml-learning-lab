@@ -1,0 +1,1 @@
+Investigate optimisation, learning-rate schedules, weight decay, dropout, batch/layer normalisation, early stopping, gradient clipping and experiment tracking.

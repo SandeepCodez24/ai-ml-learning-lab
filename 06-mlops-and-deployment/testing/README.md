@@ -1,0 +1,1 @@
+Write unit tests for preprocessing and model utilities, integration tests for inference, schema validation, regression tests and smoke tests. Test failure paths too.

@@ -1,0 +1,1 @@
+Store personal chapter summaries, questions, worked examples and links to original implementations. For Hands-On Machine Learning, note the edition and use matching official notebooks.

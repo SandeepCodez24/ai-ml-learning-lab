@@ -1,0 +1,1 @@
+Build perceptrons and multilayer networks. Study activations, logits, loss functions, batching, initialisation, optimisers, regularisation and generalisation.

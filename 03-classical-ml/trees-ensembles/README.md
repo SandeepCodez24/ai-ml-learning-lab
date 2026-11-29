@@ -1,0 +1,1 @@
+Study decision trees, random forests, bagging, boosting and gradient-boosted trees. Understand impurity, feature importance, bias/variance and validation.

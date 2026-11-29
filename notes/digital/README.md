@@ -1,0 +1,1 @@
+Store longer structured explanations, course summaries, worked examples and personal reference notes here. Prefer Markdown with headings, equations and links to related code. Keep one topic per file.

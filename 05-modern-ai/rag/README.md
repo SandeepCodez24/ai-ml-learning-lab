@@ -1,0 +1,1 @@
+Build RAG in stages: document ingestion, parsing, chunking, embeddings, indexing, retrieval, reranking, grounded generation and citation checks. Evaluate retrieval and answer quality separately.

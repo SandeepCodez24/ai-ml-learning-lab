@@ -1,0 +1,1 @@
+Use virtual environments, pinned dependencies, pyproject.toml and reproducible setup instructions. Separate development, training and inference dependencies where useful.

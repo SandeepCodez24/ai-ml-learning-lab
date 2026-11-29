@@ -1,0 +1,1 @@
+Understand autoregressive language modelling, pretraining objectives, context windows, decoding, prompting, evaluation and model limitations. Compare outputs using controlled prompts and test sets.
