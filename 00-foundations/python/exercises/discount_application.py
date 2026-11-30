@@ -15,9 +15,6 @@ def calculate_discount_price(price, discount):
   if (price <= 0):
     print("Invalid: Price")
     return None
-  elif not (0 <= discount <= 100):
-      print("Invalid: Discount range")
-      return None
   else:
     discount_price = price - discount
     return int(discount_price)
@@ -46,8 +43,10 @@ def calculate_final_price(price, discount, tax_rate):
       print("Invalid: Tax range")
       return None
   elif (price > 0):
-    discounted_price = calculate_discount_price(price, discount)
-    final_price = discounted_price + tax_rate
+    discount_price = calculate_discount(price, discount)
+    discounted_price = calculate_discount_price(price, discount_price)
+    tax_amount = calculate_tax(discounted_price, tax_rate)
+    final_price = discounted_price + tax_amount
     return int(final_price)
   else:
     return None
@@ -65,7 +64,7 @@ discount = 20
 tax_rate = 18
 discount_price = calculate_discount(original_price,discount)
 discounted_price = calculate_discount_price(original_price, discount_price)
-tax_price = calculate_tax(discount_price, tax_rate)
+tax_price = calculate_tax(discounted_price, tax_rate)
 print("Original_Price: ", original_price)
 print("discount: ", discount_price)
 print("Discounted Price: ", discounted_price)
