@@ -4,7 +4,7 @@ def calculate_discount(price, percentage):
     return None
   if not (0 <= percentage <= 100):
       print("Invalid: Discount range")
-      return None
+      return 0
   elif (price > 0):
     discount = (price * percentage) / 100
     return int(discount)
@@ -15,6 +15,9 @@ def calculate_discount_price(price, discount):
   if (price <= 0):
     print("Invalid: Price")
     return None
+  elif (discount == 0):
+    print("Invalid: Discount")
+    return 0
   else:
     discount_price = price - discount
     return int(discount_price)
@@ -59,8 +62,8 @@ def display_invoice(price, discount, tax, final_price):
   print("Final Price: ", final_price)
 
 
-original_price = 10000
-discount = 20
+original_price = 500
+discount = 850
 tax_rate = 18
 discount_price = calculate_discount(original_price,discount)
 discounted_price = calculate_discount_price(original_price, discount_price)
